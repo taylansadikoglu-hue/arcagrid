@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0f1419" />
+    <title>Jan ship board</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <header class="hero">
+        <p class="eyebrow">Australia · 1–7 Jan 2027 AEST</p>
+        <h1>Jan ship board</h1>
+        <p class="sub" id="updated">Updated 15 Dec 2026, 10:22 am Asia/Makassar</p>
+      </header>
+
+      <section class="strip" aria-label="Headline status">
+        <div class="chip ok">
+          <span class="chip-label">Engine</span>
+          <strong>PASS</strong>
+          <span class="chip-meta">3f648df</span>
+        </div>
+        <div class="chip ok">
+          <span class="chip-label">Landing API</span>
+          <strong>401</strong>
+          <span class="chip-meta">was 404</span>
+        </div>
+        <div class="chip wait">
+          <span class="chip-label">Website</span>
+          <strong>Held</strong>
+          <span class="chip-meta">Nov 27 live</span>
+        </div>
+        <div class="chip warn">
+          <span class="chip-label">Demo freeze</span>
+          <strong>0 / 7</strong>
+          <span class="chip-meta">green days</span>
+        </div>
+      </section>
+
+      <section>
+        <h2>Live now</h2>
+        <ul class="rows" id="live">
+          <li class="ok"><span>Box access</span><b>In · arcgrid-seed-01</b></li>
+          <li class="ok"><span>Engine ff + pm2</span><b>PASS · online</b></li>
+          <li class="ok"><span>/api/landing/*</span><b>PASS · 401</b></li>
+          <li class="bad"><span>Website cutover</span><b>Waiting · go website</b></li>
+          <li class="warn"><span>Stash on box</span><b>Left · fate TBD</b></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Launch order</h2>
+        <ol class="gates">
+          <li class="warn"><b>1. Collection</b> In progress · Meta free ceiling · Google est. 20 Jan</li>
+          <li class="bad"><b>2. Demo locked</b> Not ready · 0 of 7 green days</li>
+          <li class="info"><b>3. Rehearsal</b> Checklist built · live walk after site ship</li>
+          <li><b>4. Outreach</b> Held until rehearsal</li>
+          <li><b>5. Payment</b> Last</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Engine prove</h2>
+        <ul class="rows">
+          <li class="ok"><span>platform-grid</span><b>200</b></li>
+          <li class="ok"><span>landing market-snapshot</span><b>401</b></li>
+          <li class="ok"><span>landing company-shell</span><b>401</b></li>
+          <li class="ok"><span>api.marketstell.com landing</span><b>401</b></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Waiting on you</h2>
+        <ul class="todo">
+          <li class="done">Engine ship</li>
+          <li>Type <code>go website</code> for cutover</li>
+          <li>pm2 save (separate go)</li>
+          <li>git push from box (D119)</li>
+          <li>Stash fate: leave / pop / discard</li>
+        </ul>
+      </section>
+
+      <footer>
+        <p>
+          Snapshot from the Grok builder. Not live telemetry. Open on phone without
+          Cursor. Public product stays at
+          <a href="https://marketstell.com/">marketstell.com</a>.
+        </p>
+      </footer>
+    </main>
+    <script src="./status.js"></script>
+  </body>
+</html>
